@@ -1,5 +1,8 @@
 # CodePace - 编码节奏
 
+#  （已上传至GitHub个人项目仓库，网址：https://[github.com/RohKian/CodePace](https://github.com/RohKian/CodePace)）  
+
+
 一款面向编程学习者的 Flutter 移动应用，核心定位是"计划管理 + AI 辅助学习"。帮助用户制定个性化编程学习计划，追踪每日任务完成情况，并通过 AI 问答辅助理解技术概念。
 
 ## 功能特性
@@ -44,6 +47,7 @@ lib/
 ## 开发规范
 
 项目根目录下的 `.clinerules` 文件包含完整的开发规范（skill），涵盖：
+
 - 项目概述与目标用户
 - 核心功能模块与技术栈
 - 设计规范（配色、字体、交互）
